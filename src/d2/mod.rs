@@ -1,9 +1,10 @@
 pub mod pt1;
+pub mod pt2;
 
 pub fn main() {
     let input = std::fs::read_to_string("./inputs/d2.txt").unwrap();
 
-    println!("{}", pt1::calculate_answer(input));
+    println!("{}", pt2::calculate_answer(input));
 }
 
 #[cfg(test)]
@@ -23,13 +24,11 @@ mod tests {
         )
     }
 
-    /*
     #[test]
     fn pt2_example_input() {
         assert_eq!(
             crate::d2::pt2::calculate_answer(EXAMPLE_INPUT.to_string()),
-            31
+            4
         )
     }
-    */
 }
